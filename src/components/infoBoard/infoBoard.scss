@@ -82,10 +82,14 @@
 
 .infoBoardSlider {
   position: relative;
- 
+  .swiper-wrapper {
+    align-items: stretch;
+  }
   .swiper-slide {
     width: 280px;
     flex-shrink: 0;
+    display: flex;
+    height: auto;
   }
   &__arrow {
     position: absolute;
