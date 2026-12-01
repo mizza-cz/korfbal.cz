@@ -14,23 +14,119 @@
     <div class="programSection__heading">
       <h1 class="h1">PROGRAM</h1>
 
-      <div class="programSection__calendar">
-        <a href="#" class="programSection__arrow" aria-label="Předchozí den">
+      <div
+        class="programSection__calendar js-program-calendar"
+        data-match-dates="2026-10-03,2026-10-04,2026-10-10,2026-10-11,2026-10-17,2026-10-18,2026-10-24,2026-10-25,2026-10-31"
+      >
+        <a
+          href="?date=2026-10-17"
+          class="programSection__today js-calendar-today"
+        >
+          DNES
+        </a>
+
+        <a
+          href="?date=2026-10-16"
+          class="programSection__arrow js-calendar-previous-day"
+          aria-label="Předchozí den"
+        >
           <img src="images/ico/arrow-left.svg" width="18" height="18" alt="" />
         </a>
 
-        <div class="programSection__date">
-          <div class="programSection__weekday">SOBOTA</div>
-          <div class="programSection__dateValue">17. 10. 2026</div>
-        </div>
+        <button
+          class="programSection__date js-calendar-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="program-calendar"
+          aria-label="Otevřít kalendář"
+        >
+          <span class="programSection__weekday js-calendar-weekday"
+            >SOBOTA</span
+          >
+
+          <span class="programSection__dateLine">
+            <span class="programSection__dateValue js-calendar-date">
+              17. 10. 2026
+            </span>
+            <img
+              class="programSection__chevron"
+              src="images/ico/chevron-down.svg"
+              width="18"
+              height="18"
+              alt=""
+            />
+          </span>
+        </button>
 
         <a
-          href="#"
-          class="programSection__arrow programSection__arrow--next"
+          href="?date=2026-10-18"
+          class="programSection__arrow programSection__arrow--next js-calendar-next-day"
           aria-label="Následující den"
         >
           <img src="images/ico/arrow-left.svg" width="18" height="18" alt="" />
         </a>
+
+        <div
+          class="programCalendar js-calendar-panel"
+          id="program-calendar"
+          role="region"
+          aria-label="Kalendář zápasů"
+          hidden
+        >
+          <div class="programCalendar__header">
+            <button
+              class="programCalendar__arrow js-calendar-previous-month"
+              type="button"
+              aria-label="Předchozí měsíc"
+            >
+              <img
+                src="images/ico/arrow-left.svg"
+                width="14"
+                height="14"
+                alt=""
+              />
+            </button>
+
+            <div
+              class="programCalendar__month js-calendar-month"
+              aria-live="polite"
+            ></div>
+
+            <button
+              class="programCalendar__arrow programCalendar__arrow--next js-calendar-next-month"
+              type="button"
+              aria-label="Následující měsíc"
+            >
+              <img
+                src="images/ico/arrow-left.svg"
+                width="14"
+                height="14"
+                alt=""
+              />
+            </button>
+          </div>
+
+          <div class="programCalendar__weekdays" aria-hidden="true">
+            <span>PO</span>
+            <span>ÚT</span>
+            <span>ST</span>
+            <span>ČT</span>
+            <span>PÁ</span>
+            <span>SO</span>
+            <span>NE</span>
+          </div>
+
+          <div class="programCalendar__days js-calendar-days"></div>
+
+          <div class="programCalendar__footer">
+            <a
+              href="?date=2026-10-17"
+              class="programSection__today js-calendar-today"
+            >
+              DNES
+            </a>
+          </div>
+        </div>
       </div>
     </div>
 
