@@ -1,97 +1,96 @@
 window.cookieConsentSettings = {
-  current_lang: "sk",
+  current_lang: "cs",
 
   autoclear_cookies: true, // default: false
 
-  theme_css: "css/cookie-consent.css", // 🚨 replace with a valid path
+  theme_css: "css/cookie-consent.css",
 
   page_scripts: true, // default: false
 
   languages: {
-    sk: {
+    cs: {
       consent_modal: {
-        title: "Táto webová stránka používa cookies",
+        title: "Tato webová stránka používá cookies",
 
         description:
-          'Tieto webové stránky používajú súbory cookies na poskytovanie služieb, personalizáciu reklám a analýzu návštevnosti. Niektoré z nich sú nevyhnutné na fungovanie stránky, o niektorých však môžete rozhodnúť sami. Viac o používaní súborov cookies sa dozviete nižšie. Môžete povoliť všetky, vybrať jednotlivé alebo všetky odmietnuť. Viac informácií získate kedykoľvek na stránke Zásady používania súborov cookies. <button type="button" data-cc="c-settings" class="cc-link">Nastavenie cookies</button>',
+          'Tyto webové stránky používají soubory cookies k poskytování služeb, personalizaci reklam a analýze návštěvnosti. Některé z nich jsou nezbytné pro správné fungování stránek, o použití ostatních však můžete rozhodnout sami. Více informací o používání souborů cookies naleznete níže. Můžete povolit všechny cookies, vybrat jednotlivé kategorie nebo všechny volitelné cookies odmítnout. Podrobnější informace naleznete na stránce Zásady používání souborů cookies. <button type="button" data-cc="c-settings" class="cc-link">Nastavení cookies</button>',
 
         primary_btn: {
-          text: "Prijať všetko",
-          role: "accept_all", // 'accept_selected' or 'accept_all'
+          text: "Přijmout vše",
+          role: "accept_all",
         },
 
         secondary_btn: {
-          text: "Iba nevyhnutné",
-          role: "accept_necessary", // 'settings' or 'accept_necessary'
+          text: "Pouze nezbytné",
+          role: "accept_necessary",
         },
       },
 
       settings_modal: {
-        title: "Nastavenie cookies",
+        title: "Nastavení cookies",
 
-        save_settings_btn: "Uložiť moje voľby",
+        save_settings_btn: "Uložit moje volby",
 
-        accept_all_btn: "Prijať všetko",
+        accept_all_btn: "Přijmout vše",
 
-        reject_all_btn: "Odmietnuť všetko",
+        reject_all_btn: "Odmítnout vše",
 
-        close_btn_label: "Zavrieť",
+        close_btn_label: "Zavřít",
 
         cookie_table_headers: [
-          { col1: "Názov" },
+          { col1: "Název" },
           { col2: "Doména" },
-          { col3: "Platnosť do" },
+          { col3: "Platnost" },
           { col4: "Popis" },
         ],
 
         blocks: [
           {
-            title: "Používanie cookies",
+            title: "Používání cookies",
 
             description:
-              "Tieto webové stránky používajú súbory cookies na poskytovanie služieb, personalizáciu reklám a analýzu návštevnosti. Niektoré z nich sú nevyhnutné na fungovanie stránky, o niektorých však môžete rozhodnúť sami.",
+              "Tyto webové stránky používají soubory cookies k poskytování služeb, personalizaci reklam a analýze návštěvnosti. Některé z nich jsou nezbytné pro správné fungování stránek, o použití ostatních však můžete rozhodnout sami.",
           },
 
           {
-            title: "Funkčné cookies – vždy povolené",
+            title: "Funkční cookies – vždy povoleny",
 
             description:
-              "Tieto súbory cookies sú nevyhnutné pre základné funkcie stránky, a preto sú vždy povolené.",
+              "Tyto soubory cookies jsou nezbytné pro správné fungování stránek, a proto jsou vždy povoleny.",
 
             toggle: {
               value: "necessary",
               enabled: true,
-              readonly: true, // cookie categories with readonly=true are all treated as "necessary cookies"
+              readonly: true,
             },
           },
 
           {
-            title: "Štatistické cookies",
+            title: "Statistické cookies",
 
             description:
-              "Štatistické cookies umožňujú majiteľom webových stránok sledovať návštevnosť webových stránok. Anonymne zhromažďujú a poskytujú informácie, ktoré pomáhajú zlepšovať obsah stránok.",
+              "Statistické cookies umožňují provozovatelům webových stránek sledovat jejich návštěvnost. Anonymně shromažďují a poskytují informace, které pomáhají zlepšovat obsah a fungování stránek.",
 
             toggle: {
-              value: "analytics", // your cookie category
+              value: "analytics",
               enabled: false,
               readonly: false,
             },
 
             /*
             cookie_table: [
-              // list of all expected cookies
               {
-                col1: '^_ga', // match all cookies starting with "_ga"
-                col2: 'google.com',
-                col3: '2 years',
-                col4: 'description ...',
+                col1: "^_ga",
+                col2: "google.com",
+                col3: "2 roky",
+                col4: "Popis...",
                 is_regex: true,
               },
               {
-                col1: '_gid',
-                col2: 'google.com',
-                col3: '1 day',
-                col4: 'description ...',
+                col1: "_gid",
+                col2: "google.com",
+                col3: "1 den",
+                col4: "Popis...",
               },
             ],
             */
@@ -101,7 +100,7 @@ window.cookieConsentSettings = {
             title: "Marketingové cookies",
 
             description:
-              "Marketingové cookies sa používajú na sledovanie návštevníkov na webových stránkach. Ich cieľom je zobrazovať reklamu, ktorá je relevantná a zaujímavá pre jednotlivého používateľa, a tým hodnotnejšia pre vydavateľov a inzerentov tretích strán.",
+              "Marketingové cookies se používají ke sledování návštěvníků na webových stránkách. Jejich cílem je zobrazovat reklamu, která je relevantní a zajímavá pro jednotlivé uživatele, a tím hodnotnější pro provozovatele webových stránek a inzerenty třetích stran.",
 
             toggle: {
               value: "targeting",
@@ -111,10 +110,10 @@ window.cookieConsentSettings = {
           },
 
           {
-            title: "Sociálne médiá",
+            title: "Sociální sítě",
 
             description:
-              "So súhlasom s cookies sociálnych médií sa môžete pripojiť k svojim sociálnym sieťam a prostredníctvom nich zdieľať obsah z našej webovej stránky. Pri ich vypnutí sa nebude zobrazovať obsah zo sociálnych sietí (Facebook, Twitter, YouTube a ďalšie).",
+              "Pokud udělíte souhlas s používáním cookies sociálních sítí, můžete se připojit ke svým sociálním sítím a jejich prostřednictvím sdílet obsah z našich webových stránek. Pokud tuto kategorii zakážete, obsah ze sociálních sítí, jako jsou Facebook, X, YouTube a další, se nebude zobrazovat.",
 
             toggle: {
               value: "social",
