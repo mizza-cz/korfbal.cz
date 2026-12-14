@@ -1455,19 +1455,27 @@
           >
             Statistiky
           </div>
+
           <h2 class="h1 text-center mb-4">Top střelci</h2>
+
           <div class="table-responsive">
-            <table class="table tableLight">
+            <table
+              class="table tableLight competitionStatsTable competitionStatsTable--basic"
+            >
               <thead>
                 <tr>
                   <th style="width: 52px">#</th>
                   <th>Hráč</th>
-                  <th style="width: 52px">Skóre</th>
+                  <th class="competitionStatsTable__score">Skóre</th>
+                  <th><abbr title="Žlutá karta">ŽK</abbr></th>
+                  <th><abbr title="Červená karta">ČK</abbr></th>
                 </tr>
               </thead>
+
               <tbody>
                 <tr>
                   <td class="font-display text-base-16">1</td>
+
                   <td>
                     <div class="d-flex align-items-center gap-4">
                       <img
@@ -1475,8 +1483,9 @@
                         width="40"
                         height="40"
                         src="images/content/ava.png"
-                        alt="photo"
+                        alt="Tereza Hájková"
                       />
+
                       <a class="hover-outline" href="#">
                         <div class="fw-bold">Tereza Hájková</div>
                         <div
@@ -1487,10 +1496,15 @@
                       </a>
                     </div>
                   </td>
-                  <td class="h4">147</td>
+
+                  <td class="h4 competitionStatsTable__score">147</td>
+                  <td class="h4">2</td>
+                  <td class="h4">0</td>
                 </tr>
+
                 <tr>
                   <td class="font-display text-base-16">2</td>
+
                   <td>
                     <div class="d-flex align-items-center gap-4">
                       <img
@@ -1498,22 +1512,28 @@
                         width="40"
                         height="40"
                         src="images/content/ava.png"
-                        alt="photo"
+                        alt="Petr Novák"
                       />
+
                       <a class="hover-outline" href="#">
-                        <div class="fw-bold">Tereza Hájková</div>
+                        <div class="fw-bold">Petr Novák</div>
                         <div
                           class="text-uppercase text-primary-50 text-bold-10"
                         >
-                          KK BRN
+                          PRO
                         </div>
                       </a>
                     </div>
                   </td>
-                  <td class="h4">147</td>
+
+                  <td class="h4 competitionStatsTable__score">132</td>
+                  <td class="h4">1</td>
+                  <td class="h4">1</td>
                 </tr>
+
                 <tr>
                   <td class="font-display text-base-16">3</td>
+
                   <td>
                     <div class="d-flex align-items-center gap-4">
                       <img
@@ -1521,22 +1541,28 @@
                         width="40"
                         height="40"
                         src="images/content/ava.png"
-                        alt="photo"
+                        alt="Jan Svoboda"
                       />
+
                       <a class="hover-outline" href="#">
-                        <div class="fw-bold">Tereza Hájková</div>
+                        <div class="fw-bold">Jan Svoboda</div>
                         <div
                           class="text-uppercase text-primary-50 text-bold-10"
                         >
-                          KK BRN
+                          ZNO
                         </div>
                       </a>
                     </div>
                   </td>
-                  <td class="h4">13</td>
+
+                  <td class="h4 competitionStatsTable__score">98</td>
+                  <td class="h4">3</td>
+                  <td class="h4">0</td>
                 </tr>
+
                 <tr>
                   <td class="font-display text-base-16 text-primary-50">4</td>
+
                   <td>
                     <div class="d-flex align-items-center gap-4">
                       <img
@@ -1544,22 +1570,28 @@
                         width="40"
                         height="40"
                         src="images/content/ava.png"
-                        alt="photo"
+                        alt="Marie Dvořáková"
                       />
+
                       <a class="hover-outline" href="#">
-                        <div class="fw-bold">Tereza Hájková</div>
+                        <div class="fw-bold">Marie Dvořáková</div>
                         <div
                           class="text-uppercase text-primary-50 text-bold-10"
                         >
-                          KK BRN
+                          KOB
                         </div>
                       </a>
                     </div>
                   </td>
-                  <td class="h4">2</td>
+
+                  <td class="h4 competitionStatsTable__score">84</td>
+                  <td class="h4">0</td>
+                  <td class="h4">0</td>
                 </tr>
+
                 <tr>
                   <td class="font-display text-base-16 text-primary-50">5</td>
+
                   <td>
                     <div class="d-flex align-items-center gap-4">
                       <img
@@ -1567,22 +1599,247 @@
                         width="40"
                         height="40"
                         src="images/content/ava.png"
-                        alt="photo"
+                        alt="Martin Černý"
                       />
+
                       <a class="hover-outline" href="#">
-                        <div class="fw-bold">Tereza Hájková</div>
+                        <div class="fw-bold">Martin Černý</div>
                         <div
                           class="text-uppercase text-primary-50 text-bold-10"
                         >
-                          KK BRN
+                          CBU
                         </div>
                       </a>
                     </div>
                   </td>
-                  <td class="h4">1</td>
+
+                  <td class="h4 competitionStatsTable__score">79</td>
+                  <td class="h4">2</td>
+                  <td class="h4">0</td>
                 </tr>
               </tbody>
             </table>
+          </div>
+          <div class="competitionStatsLegend mb-10">
+            <div class="competitionStatsLegend__title">Vysvětlivky:</div>
+
+            <ul class="competitionStatsLegend__list">
+              <li><strong>ŽK</strong><span>žlutá karta</span></li>
+              <li><strong>ČK</strong><span>červená karta</span></li>
+            </ul>
+          </div>
+          <div class="table-responsive">
+            <table
+              class="table tableLight competitionStatsTable competitionStatsTable--detailed"
+            >
+              <thead>
+                <tr>
+                  <th style="width: 52px">#</th>
+                  <th style="width: 250px">Jméno a příjmení</th>
+                  <th><abbr title="Volný hod">VH</abbr></th>
+                  <th><abbr title="Donáška">D</abbr></th>
+                  <th><abbr title="Střela blízká">SB</abbr></th>
+                  <th><abbr title="Střela střední">SS</abbr></th>
+                  <th><abbr title="Střela vzdálená">SV</abbr></th>
+                  <th><abbr title="Penalty">P</abbr></th>
+                  <th class="competitionStatsTable__score">Skóre</th>
+                  <th><abbr title="Žlutá karta">ŽK</abbr></th>
+                  <th><abbr title="Červená karta">ČK</abbr></th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td class="font-display text-base-16">1</td>
+
+                  <td>
+                    <div class="d-flex align-items-center gap-4">
+                      <img
+                        class="object-fit-cover rounded-circle"
+                        width="40"
+                        height="40"
+                        src="images/content/ava.png"
+                        alt="Tereza Hájková"
+                      />
+
+                      <a class="hover-outline" href="#">
+                        <div class="fw-bold">Tereza Hájková</div>
+                        <div
+                          class="text-uppercase text-primary-50 text-bold-10"
+                        >
+                          KK BRN
+                        </div>
+                      </a>
+                    </div>
+                  </td>
+
+                  <td class="h4">12</td>
+                  <td class="h4">18</td>
+                  <td class="h4">42</td>
+                  <td class="h4">31</td>
+                  <td class="h4">24</td>
+                  <td class="h4">20</td>
+                  <td class="h4 competitionStatsTable__score">147</td>
+                  <td class="h4">2</td>
+                  <td class="h4">0</td>
+                </tr>
+
+                <tr>
+                  <td class="font-display text-base-16">2</td>
+
+                  <td>
+                    <div class="d-flex align-items-center gap-4">
+                      <img
+                        class="object-fit-cover rounded-circle"
+                        width="40"
+                        height="40"
+                        src="images/content/ava.png"
+                        alt="Petr Novák"
+                      />
+
+                      <a class="hover-outline" href="#">
+                        <div class="fw-bold">Petr Novák</div>
+                        <div
+                          class="text-uppercase text-primary-50 text-bold-10"
+                        >
+                          PRO
+                        </div>
+                      </a>
+                    </div>
+                  </td>
+
+                  <td class="h4">8</td>
+                  <td class="h4">15</td>
+                  <td class="h4">39</td>
+                  <td class="h4">28</td>
+                  <td class="h4">27</td>
+                  <td class="h4">15</td>
+                  <td class="h4 competitionStatsTable__score">132</td>
+                  <td class="h4">1</td>
+                  <td class="h4">1</td>
+                </tr>
+
+                <tr>
+                  <td class="font-display text-base-16">3</td>
+
+                  <td>
+                    <div class="d-flex align-items-center gap-4">
+                      <img
+                        class="object-fit-cover rounded-circle"
+                        width="40"
+                        height="40"
+                        src="images/content/ava.png"
+                        alt="Jan Svoboda"
+                      />
+
+                      <a class="hover-outline" href="#">
+                        <div class="fw-bold">Jan Svoboda</div>
+                        <div
+                          class="text-uppercase text-primary-50 text-bold-10"
+                        >
+                          ZNO
+                        </div>
+                      </a>
+                    </div>
+                  </td>
+
+                  <td class="h4">7</td>
+                  <td class="h4">11</td>
+                  <td class="h4">32</td>
+                  <td class="h4">19</td>
+                  <td class="h4">17</td>
+                  <td class="h4">12</td>
+                  <td class="h4 competitionStatsTable__score">98</td>
+                  <td class="h4">3</td>
+                  <td class="h4">0</td>
+                </tr>
+
+                <tr>
+                  <td class="font-display text-base-16 text-primary-50">4</td>
+
+                  <td>
+                    <div class="d-flex align-items-center gap-4">
+                      <img
+                        class="object-fit-cover rounded-circle"
+                        width="40"
+                        height="40"
+                        src="images/content/ava.png"
+                        alt="Marie Dvořáková"
+                      />
+
+                      <a class="hover-outline" href="#">
+                        <div class="fw-bold">Marie Dvořáková</div>
+                        <div
+                          class="text-uppercase text-primary-50 text-bold-10"
+                        >
+                          KOB
+                        </div>
+                      </a>
+                    </div>
+                  </td>
+
+                  <td class="h4">5</td>
+                  <td class="h4">9</td>
+                  <td class="h4">27</td>
+                  <td class="h4">17</td>
+                  <td class="h4">16</td>
+                  <td class="h4">10</td>
+                  <td class="h4 competitionStatsTable__score">84</td>
+                  <td class="h4">0</td>
+                  <td class="h4">0</td>
+                </tr>
+
+                <tr>
+                  <td class="font-display text-base-16 text-primary-50">5</td>
+
+                  <td>
+                    <div class="d-flex align-items-center gap-4">
+                      <img
+                        class="object-fit-cover rounded-circle"
+                        width="40"
+                        height="40"
+                        src="images/content/ava.png"
+                        alt="Martin Černý"
+                      />
+
+                      <a class="hover-outline" href="#">
+                        <div class="fw-bold">Martin Černý</div>
+                        <div
+                          class="text-uppercase text-primary-50 text-bold-10"
+                        >
+                          CBU
+                        </div>
+                      </a>
+                    </div>
+                  </td>
+
+                  <td class="h4">6</td>
+                  <td class="h4">8</td>
+                  <td class="h4">25</td>
+                  <td class="h4">16</td>
+                  <td class="h4">14</td>
+                  <td class="h4">10</td>
+                  <td class="h4 competitionStatsTable__score">79</td>
+                  <td class="h4">2</td>
+                  <td class="h4">0</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="competitionStatsLegend">
+            <div class="competitionStatsLegend__title">Vysvětlivky:</div>
+
+            <ul class="competitionStatsLegend__list">
+              <li><strong>VH</strong><span>volný hod</span></li>
+              <li><strong>D</strong><span>donáška</span></li>
+              <li><strong>SB</strong><span>střela blízká</span></li>
+              <li><strong>SS</strong><span>střela střední</span></li>
+              <li><strong>SV</strong><span>střela vzdálená</span></li>
+              <li><strong>P</strong><span>penalty</span></li>
+              <li><strong>ŽK</strong><span>žlutá karta</span></li>
+              <li><strong>ČK</strong><span>červená karta</span></li>
+            </ul>
           </div>
         </div>
       </div>
