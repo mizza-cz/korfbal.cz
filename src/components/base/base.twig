@@ -35,6 +35,7 @@
     <link rel="preload" href="css/styles.css" as="style" />
     <link rel="stylesheet" media="screen, handheld" href="css/styles.css" />
     <link rel="stylesheet" media="print" href="css/prints.css" />
+    <link rel="stylesheet" type="text/css" href="css/cookie-consent.css" />
     <!--****** Styles  ******-->
 
     <!--****** Scripts  ******-->
@@ -52,6 +53,45 @@
     />
     <link rel="preload" href="js/scripts.js" as="script" />
     <!-- ****** scripts ****** -->
+    <script>
+      function preventTeamSuffixWrapping(root) {
+        var container = root || document.body;
+
+        var walker = document.createTreeWalker(
+          container,
+          NodeFilter.SHOW_TEXT,
+          null,
+          false
+        );
+
+        var textNodes = [];
+        var textNode;
+
+        while ((textNode = walker.nextNode())) {
+          textNodes.push(textNode);
+        }
+
+        textNodes.forEach(function (node) {
+          var parent = node.parentElement;
+
+          if (
+            !parent ||
+            parent.closest("script, style, textarea, input, select, option")
+          ) {
+            return;
+          }
+
+          node.nodeValue = node.nodeValue.replace(
+            /\s+(?=(?:"[A-Z]"|„[A-Z]“|“[A-Z]”)($|\s))/g,
+            "\u00A0"
+          );
+        });
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        preventTeamSuffixWrapping();
+      });
+    </script>
   </head>
   <body>
     <div class="base">
@@ -73,6 +113,8 @@
       integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
       crossorigin="anonymous"
     ></script>
+    <script src="js/cookie-consent-config.js"></script>
+    <script src="js/cookie-consent.js"></script>
     <script defer src="js/scripts.js"></script>
   </body>
 </html>

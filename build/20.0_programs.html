@@ -21,6 +21,7 @@
 	<link rel="preload" href="css/styles.css" as="style" />
 	<link rel="stylesheet" media="screen, handheld" href="css/styles.css" />
 	<link rel="stylesheet" media="print" href="css/prints.css" />
+	<link rel="stylesheet" type="text/css" href="css/cookie-consent.css" />
 	<!--****** Styles  ******-->
 
 	<!--****** Scripts  ******-->
@@ -28,6 +29,38 @@
 	<link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" as="script" crossorigin />
 	<link rel="preload" href="js/scripts.js" as="script" />
 	<!-- ****** scripts ****** -->
+	<script>
+		function preventTeamSuffixWrapping(root) {
+			var container = root || document.body;
+			var walker = document.createTreeWalker(
+				container,
+				NodeFilter.SHOW_TEXT,
+				null,
+				false
+			);
+			var textNodes = [];
+			var textNode;
+			while ((textNode = walker.nextNode())) {
+				textNodes.push(textNode);
+			}
+			textNodes.forEach(function(node) {
+				var parent = node.parentElement;
+				if (
+					!parent ||
+					parent.closest("script, style, textarea, input, select, option")
+				) {
+					return;
+				}
+				node.nodeValue = node.nodeValue.replace(
+					/\s+(?=(?:"[A-Z]"|„[A-Z]“|“[A-Z]”)($|\s))/g,
+					"\u00A0"
+				);
+			});
+		}
+		document.addEventListener("DOMContentLoaded", function() {
+			preventTeamSuffixWrapping();
+		});
+	</script>
 </head>
 
 <body>
@@ -786,7 +819,7 @@
 
 						<div class="col-lg-4">
 							<div class="d-flex gap-4 text-uppercase justify-content-center text-center hover-outline">
-								<a href="#" class="">COOKIES</a>
+								<a href="javascript:void(0);" data-cc="c-settings" aria-haspopup="dialog" class="">COOKIES</a>
 								<a href="#" class=" ">GDPR</a>
 								<a href="#" class="">PRO MÉDIA</a>
 							</div>
@@ -806,6 +839,8 @@
 	</div>
 	<script defer src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
 	<script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+	<script src="js/cookie-consent-config.js"></script>
+	<script src="js/cookie-consent.js"></script>
 	<script defer src="js/scripts.js"></script>
 </body>
 
