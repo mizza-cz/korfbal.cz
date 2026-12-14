@@ -96,30 +96,12 @@
   }
 }
 
-.table-responsive + .table-responsive {
-  margin-top: 40px;
-}
 .competitionStatsTable {
   th {
     abbr {
       color: inherit;
       text-decoration: none;
       cursor: help;
-    }
-  }
-
-  &--detailed {
-    min-width: 900px;
-    table-layout: fixed;
-
-    th:not(:first-child):not(:nth-child(2)),
-    td:not(:first-child):not(:nth-child(2)) {
-      width: 68px;
-      text-align: center;
-    }
-
-    .competitionStatsTable__score {
-      width: 88px;
     }
   }
 }
